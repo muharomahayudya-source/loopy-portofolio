@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .traffic {
+    width: 100px;
+    background: #333;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .lampu {
+    width: 60px;
+    height: 60px;
+    background: gray;
+    border-radius: 50%;
+    margin: 10px auto;
+  }
+</style>
+</head>
+
+<body>
+
+<h2>Lampu Lalu Lintas</h2>
+<p>JavaScript mengubah atribut style.</p>
+
+<button onclick="merah()">Merah</button>
+<button onclick="kuning()">Kuning</button>
+<button onclick="hijau()">Hijau</button>
+
+<br><br>
+
+<div class="traffic">
+  <div id="merah" class="lampu"></div>
+  <div id="kuning" class="lampu"></div>
+  <div id="hijau" class="lampu"></div>
+</div>
+
+<script>
+  function matiSemua() {
+    document.getElementById("merah").style.background = "gray";
+    document.getElementById("kuning").style.background = "gray";
+    document.getElementById("hijau").style.background = "gray";
+  }
+
+  function merah() {
+    matiSemua();
+    document.getElementById("merah").style.background = "red";
+  }
+
+  function kuning() {
+    matiSemua();
+    document.getElementById("kuning").style.background = "yellow";
+  }
+
+  function hijau() {
+    matiSemua();
+    document.getElementById("hijau").style.background = "green";
+  }
+</script>
+
+</body>
+</html>
